@@ -1,16 +1,17 @@
-# practica1dm
+# App del Clima - Edwin
 
-A new Flutter project.
+Aplicación educativa que consume la API de OpenWeatherMap y permite consultar el clima de 10 ciudades diferentes.
 
-## Getting Started
+## Instalación
+flutter pub get
 
-This project is a starting point for a Flutter application.
+### Ejecutar
+flutter run
 
-A few resources to get you started if this is your first Flutter project:
+#### Funcionalidad
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Escribe el nombre de la ciudad en el input y presiona "Buscar".
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* Obtén clima actual: temperatura, humedad, sensación térmica, mínima y máxima.
+
+* Las 10 ciudades disponibles: Ciudad de México, Madrid, Buenos Aires, Tokio, París, Nueva York, Londres, Berlín, Sídney, Toronto.
